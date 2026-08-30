@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+.venv/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Build outputs
+.next/
+coverage/
+dist/
+build/
+*.tsbuildinfo
+
+# IDE / tooling
+.bolt/
+.zcode/
